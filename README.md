@@ -47,10 +47,6 @@ Non-negotiable. Open a pull request if you want to argue.
 - **Lead Radar** pulls about 92,000 building permits and business licences from a municipal open data API and posts a digest to Discord.
 - **[Attendex](https://danbiocchi.github.io/Attendex/)**, a clickable prototype for a school board rule that teachers take attendance at every transition in the day. If a student goes missing, the principal's screen raises the alert straight away. The live demo works best with two tabs open side by side.
 
-### Right now
-
-I'm working on the Hermes context engine and the game. I'd like to collaborate on Rust for uncrewed systems. Ask me about Rust on drones and web servers, Hermes Agent, running models on hardware you own, or keeping a game's Discord alive. The easiest way to reach me is an issue on any repo linked here.
-
 ### Stack
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
