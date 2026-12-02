@@ -9,7 +9,7 @@
 
 I don't trust code I can't read, machines I can't see, or dependencies nobody chose on purpose.
 
-I build small and own the stack wherever I can. I've written drone flight software in Rust, a Rust web app with its own login and email verification, and a home server that runs its own language model, image models and network defence on a pair of GPUs from 2016. I'd rather understand every layer than trust the one on top.
+I build small and own the stack wherever I can. I'd rather understand every layer than trust the one on top.
 
 ### Engineering doctrine
 
