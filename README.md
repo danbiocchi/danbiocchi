@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1200&color=7DD3FC&center=true&vCenter=true&width=760&lines=Rust+for+machines+that+move;Local+first.+Small+attack+surface.;Tested+before+I+call+it+done.;Teaching+robots+to+think+but+not+overthink.">
-    <img alt="Rust for machines that move. Local first. Small attack surface. Tested before I call it done. Teaching robots to think but not overthink." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1200&color=0B5394&center=true&vCenter=true&width=760&lines=Rust+for+machines+that+move;Local+first.+Small+attack+surface.;Tested+before+I+call+it+done.;Teaching+robots+to+think+but+not+overthink.">
-  </picture>
+  <img alt="Animated banner: a small figure and a giant fragmented face exchanging light. Lines: Rust for machines that move. Local first. Small attack surface. Tested before I call it done. Teaching robots to think but not overthink. Physics doesn't accept pull requests. Undefined behaviour is still behaviour. Every dependency is a stranger in your build. The cloud is someone else's failure mode. Gravity is the final integration test. A Kalman filter is hope with error bars. Sensors lie. Fuse them anyway. Fail loud. Recover quiet. Determinism is a gift to your future self. Latency is a budget. Spend it on purpose." src="assets/animated-hero.svg" width="100%">
 </p>
 
 ## Manifesto
