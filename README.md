@@ -6,11 +6,7 @@
 
 I don't trust code I can't read, machines I can't see, or dependencies nobody chose on purpose.
 
-I build small and own the stack wherever I can. I'd rather understand every layer than trust the one on top.
-
 ### Engineering doctrine
-
-Non-negotiable. Open a pull request if you want to argue.
 
 1. **Small attack surface.** Reuse what's already installed. New software comes from a well-maintained official source, gets pinned to a version, and has to earn its place.
 2. **Working beats claimed.** I run it before I say it works. If I haven't tested it, I say so.
