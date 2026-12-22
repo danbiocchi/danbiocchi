@@ -1,187 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 736" width="970" height="736" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1010" width="960" height="1010" role="img" aria-labelledby="t d">
 <title id="t">What's on the bench</title>
-<desc id="d">A graph of the apps and services on my home server and how they connect, plus my other projects.</desc>
+<desc id="d">My Colmi smart ring projects, the apps and services on my home server, and my other projects. Dots move from sender to receiver, and each label says what is sent.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-.l{font-size:13px;font-weight:600;fill:#1f2328}
-.s{font-size:10.5px;fill:#59636e}
-.h{font-size:11px;font-weight:700;letter-spacing:.12em;fill:#59636e}
-.e{fill:none;stroke:#0B5394;stroke-opacity:0.35;stroke-width:1.4}
-.f{fill:none;stroke:#0B5394;stroke-width:1.6;stroke-dasharray:3 22;stroke-linecap:round;opacity:.85;
-   animation:flow 2.8s linear infinite}
-.et{font-size:10px;font-style:italic;fill:#59636e}
-.p{fill:none;stroke:#0B5394;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center;
-   animation:pulse 3.2s ease-out infinite}
-@keyframes flow{to{stroke-dashoffset:-25}}
-@keyframes pulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
-@media (prefers-reduced-motion:reduce){.f,.p{animation:none}.f{display:none}}
+.l{font-size:14px;font-weight:600;fill:#1f2328}
+.s{font-size:11.5px;fill:#59636e}
+.h{font-size:12px;font-weight:700;letter-spacing:.1em;fill:#59636e}
+.e{font-size:11.5px;fill:#59636e}
+.r,.f,.g{fill:none;stroke:#0b5cad}
+.r{stroke-opacity:.38;stroke-width:1.5}
+.f,.g{stroke-linecap:round;stroke-dasharray:.01 27.99;animation:flow 1.3s linear infinite}
+.f{stroke-width:4.5}
+.g{stroke-width:10;stroke-opacity:.14}
+.c .r,.c .f,.c .g{stroke:#7a3fd1}
+.p{fill:none;stroke:#1a7f37;stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@media (prefers-reduced-motion:reduce){.f,.g,.p{animation:none;display:none}}
 </style>
-<rect x="16" y="14" width="938" height="462" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
-<text class="h" x="34" y="40">HOME SERVER</text>
-<rect x="16" y="590" width="938" height="112" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
-<text class="h" x="34" y="616">ALSO ON THE BENCH</text>
-<path class="e" d="M268,245 L110,95"/>
-<path class="f" d="M268,245 L110,95" style="animation-delay:-0.00s"/>
-<path class="e" d="M268,245 L270,95"/>
-<path class="f" d="M268,245 L270,95" style="animation-delay:-0.37s"/>
-<path class="e" d="M268,245 L432,95"/>
-<path class="f" d="M268,245 L432,95" style="animation-delay:-0.74s"/>
-<path class="e" d="M268,245 L96,245"/>
-<path class="f" d="M268,245 L96,245" style="animation-delay:-1.11s"/>
-<path class="e" d="M268,245 L445,245"/>
-<path class="f" d="M268,245 L445,245" style="animation-delay:-1.48s"/>
-<path class="e" d="M268,245 L102,395"/>
-<path class="f" d="M268,245 L102,395" style="animation-delay:-1.85s"/>
-<path class="e" d="M268,245 L270,395"/>
-<path class="f" d="M268,245 L270,395" style="animation-delay:-2.22s"/>
-<path class="e" d="M268,245 L444,395"/>
-<path class="f" d="M268,245 L444,395" style="animation-delay:-2.59s"/>
-<path class="e" d="M660,48 L660,145"/>
-<path class="f" d="M660,48 L660,145" style="animation-delay:-0.16s"/>
-<path class="e" d="M660,145 Q470,150 268,245"/>
-<path class="f" d="M660,145 Q470,150 268,245" style="animation-delay:-0.53s"/>
-<path class="e" d="M660,145 L432,95"/>
-<path class="f" d="M660,145 L432,95" style="animation-delay:-0.90s"/>
-<path class="e" d="M660,145 Q430,-40 270,95"/>
-<path class="f" d="M660,145 Q430,-40 270,95" style="animation-delay:-1.27s"/>
-<path class="e" d="M858,145 L660,145"/>
-<path class="f" d="M858,145 L660,145" style="animation-delay:-1.64s"/>
-<path class="e" d="M858,145 L858,360"/>
-<path class="f" d="M858,145 L858,360" style="animation-delay:-2.01s"/>
-<path class="e" d="M858,145 L660,360"/>
-<path class="f" d="M858,145 L660,360" style="animation-delay:-2.38s"/>
-<path class="e" d="M445,245 L660,245"/>
-<path class="f" d="M445,245 L660,245" style="animation-delay:-2.75s"/>
-<path class="e" d="M660,245 L660,360"/>
-<path class="f" d="M660,245 L660,360" style="animation-delay:-0.32s"/>
-<path class="e" d="M270,395 L186,534"/>
-<path class="f" d="M270,395 L186,534" style="animation-delay:-0.69s"/>
-<path class="e" d="M102,395 L186,534"/>
-<path class="f" d="M102,395 L186,534" style="animation-delay:-1.06s"/>
-<path class="e" d="M858,360 L691,534"/>
-<path class="f" d="M858,360 L691,534" style="animation-delay:-1.43s"/>
-<path class="e" d="M444,395 L691,534"/>
-<path class="f" d="M444,395 L691,534" style="animation-delay:-1.80s"/>
-<path class="e" d="M691,534 L691,652"/>
-<path class="f" d="M691,534 L691,652" style="animation-delay:-2.17s"/>
-<rect x="185.5" y="220.0" width="165" height="50" rx="25.0" fill="#e3eefa" stroke="#0B5394" stroke-width="1.6"/>
-<circle class="p" cx="201.5" cy="245" r="3.5" style="animation-delay:0.00s"/>
-<circle cx="201.5" cy="245" r="3.5" fill="#0B5394"/>
-<text class="l" x="275.0" y="242" text-anchor="middle">Home Hub</text>
-<text class="s" x="275.0" y="257" text-anchor="middle">one Python server</text>
-<rect x="43.0" y="73.0" width="134" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="59.0" cy="95" r="3.5" style="animation-delay:0.29s"/>
-<circle cx="59.0" cy="95" r="3.5" fill="#0B5394"/>
-<text class="l" x="117.0" y="92" text-anchor="middle">Transcribe</text>
-<text class="s" x="117.0" y="107" text-anchor="middle">speech to text</text>
-<rect x="203.0" y="73.0" width="134" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="219.0" cy="95" r="3.5" style="animation-delay:0.58s"/>
-<circle cx="219.0" cy="95" r="3.5" fill="#0B5394"/>
-<text class="l" x="277.0" y="92" text-anchor="middle">Transmute</text>
-<text class="s" x="277.0" y="107" text-anchor="middle">file converter</text>
-<rect x="356.5" y="73.0" width="151" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="372.5" cy="95" r="3.5" style="animation-delay:0.87s"/>
-<circle cx="372.5" cy="95" r="3.5" fill="#0B5394"/>
-<text class="l" x="439.0" y="92" text-anchor="middle">Lead Radar</text>
-<text class="s" x="439.0" y="107" text-anchor="middle">Municipal lead tracker</text>
-<rect x="23.5" y="223.0" width="145" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="39.5" cy="245" r="3.5" style="animation-delay:1.16s"/>
-<circle cx="39.5" cy="245" r="3.5" fill="#0B5394"/>
-<text class="l" x="103.0" y="242" text-anchor="middle">3D Modeller</text>
-<text class="s" x="103.0" y="257" text-anchor="middle">viewer · renders</text>
-<rect x="364.0" y="223.0" width="162" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="380.0" cy="245" r="3.5" style="animation-delay:1.45s"/>
-<circle cx="380.0" cy="245" r="3.5" fill="#0B5394"/>
-<text class="l" x="452.0" y="242" text-anchor="middle">AI Gallery</text>
-<text class="s" x="452.0" y="257" text-anchor="middle">scores image models</text>
-<rect x="32.0" y="373.0" width="140" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="48.0" cy="395" r="3.5" style="animation-delay:1.74s"/>
-<circle cx="48.0" cy="395" r="3.5" fill="#0B5394"/>
-<text class="l" x="109.0" y="392" text-anchor="middle">Loom</text>
-<text class="s" x="109.0" y="407" text-anchor="middle">network defence</text>
-<rect x="206.0" y="373.0" width="128" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="222.0" cy="395" r="3.5" style="animation-delay:2.03s"/>
-<circle cx="222.0" cy="395" r="3.5" fill="#0B5394"/>
-<text class="l" x="277.0" y="392" text-anchor="middle">Pi Fleet</text>
-<text class="s" x="277.0" y="407" text-anchor="middle">Raspberry Pis</text>
-<rect x="357.0" y="373.0" width="174" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="373.0" cy="395" r="3.5" style="animation-delay:2.32s"/>
-<circle cx="373.0" cy="395" r="3.5" fill="#0B5394"/>
-<text class="l" x="451.0" y="392" text-anchor="middle">Control Room</text>
-<text class="s" x="451.0" y="407" text-anchor="middle">uptime · GPUs · spend</text>
-<rect x="568.5" y="26.0" width="183" height="44" rx="22.0" fill="#edf4fc" stroke="#0B5394" stroke-width="1.6"/>
-<circle class="p" cx="584.5" cy="48" r="3.5" style="animation-delay:2.61s"/>
-<circle cx="584.5" cy="48" r="3.5" fill="#0B5394"/>
-<text class="l" x="667.0" y="45" text-anchor="middle">hermes-vcc-engine</text>
-<text class="s" x="667.0" y="60" text-anchor="middle">context compaction</text>
-<rect x="587.5" y="123.0" width="145" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="603.5" cy="145" r="3.5" style="animation-delay:2.90s"/>
-<circle cx="603.5" cy="145" r="3.5" fill="#0B5394"/>
-<text class="l" x="667.0" y="142" text-anchor="middle">Hermes Agent</text>
-<text class="s" x="667.0" y="157" text-anchor="middle">agent · WebUI</text>
-<rect x="587.5" y="223.0" width="145" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="603.5" cy="245" r="3.5" style="animation-delay:3.19s"/>
-<circle cx="603.5" cy="245" r="3.5" fill="#0B5394"/>
-<text class="l" x="667.0" y="242" text-anchor="middle">ComfyUI</text>
-<text class="s" x="667.0" y="257" text-anchor="middle">image generation</text>
-<rect x="580.0" y="338.0" width="160" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="596.0" cy="360" r="3.5" style="animation-delay:0.28s"/>
-<circle cx="596.0" cy="360" r="3.5" fill="#0B5394"/>
-<text class="l" x="667.0" y="357" text-anchor="middle">2× Pascal GPUs</text>
-<text class="s" x="667.0" y="372" text-anchor="middle">GTX 1080 + 1070</text>
-<rect x="770.0" y="123.0" width="176" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="786.0" cy="145" r="3.5" style="animation-delay:0.57s"/>
-<circle cx="786.0" cy="145" r="3.5" fill="#0B5394"/>
-<text class="l" x="865.0" y="142" text-anchor="middle">llama.cpp router</text>
-<text class="s" x="865.0" y="157" text-anchor="middle">local Qwen 27B</text>
-<rect x="778.0" y="338.0" width="160" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="794.0" cy="360" r="3.5" style="animation-delay:0.86s"/>
-<circle cx="794.0" cy="360" r="3.5" fill="#0B5394"/>
-<text class="l" x="865.0" y="357" text-anchor="middle">Hermes gateway</text>
-<text class="s" x="865.0" y="372" text-anchor="middle">chat front end</text>
-<rect x="127.5" y="512.0" width="117" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="143.5" cy="534" r="3.5" style="animation-delay:1.15s"/>
-<circle cx="143.5" cy="534" r="3.5" fill="#0B5394"/>
-<text class="l" x="193.0" y="531" text-anchor="middle">Pi-hole</text>
-<text class="s" x="193.0" y="546" text-anchor="middle">Pi Zero 2 W</text>
-<rect x="595.5" y="512.0" width="191" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle class="p" cx="611.5" cy="534" r="3.5" style="animation-delay:1.44s"/>
-<circle cx="611.5" cy="534" r="3.5" fill="#0B5394"/>
-<text class="l" x="698.0" y="531" text-anchor="middle">Discord</text>
-<text class="s" x="698.0" y="546" text-anchor="middle">bot · alerts · community</text>
-<rect x="32.5" y="630.0" width="179" height="44" rx="22.0" fill="#edf4fc" stroke="#0B5394" stroke-width="1.6"/>
-<circle class="p" cx="48.5" cy="652" r="3.5" style="animation-delay:1.73s"/>
-<circle cx="48.5" cy="652" r="3.5" fill="#0B5394"/>
-<text class="l" x="129.0" y="649" text-anchor="middle">airborne-oxide</text>
-<text class="s" x="129.0" y="664" text-anchor="middle">Rust · flight software</text>
-<rect x="229.5" y="630.0" width="157" height="44" rx="22.0" fill="#edf4fc" stroke="#0B5394" stroke-width="1.6"/>
-<circle class="p" cx="245.5" cy="652" r="3.5" style="animation-delay:2.02s"/>
-<circle cx="245.5" cy="652" r="3.5" fill="#0B5394"/>
-<text class="l" x="315.0" y="649" text-anchor="middle">OxidizedOasis</text>
-<text class="s" x="315.0" y="664" text-anchor="middle">Rust · Actix + Yew</text>
-<rect x="405.5" y="630.0" width="179" height="44" rx="22.0" fill="#edf4fc" stroke="#0B5394" stroke-width="1.6"/>
-<circle class="p" cx="421.5" cy="652" r="3.5" style="animation-delay:2.31s"/>
-<circle cx="421.5" cy="652" r="3.5" fill="#0B5394"/>
-<text class="l" x="502.0" y="649" text-anchor="middle">Attendex</text>
-<text class="s" x="502.0" y="664" text-anchor="middle">attendance · live demo</text>
-<rect x="603.0" y="630.0" width="176" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle cx="619.0" cy="652" r="3.5" fill="#6e7781"/>
-<text class="l" x="698.0" y="649" text-anchor="middle">4v4 tactics game</text>
-<text class="s" x="698.0" y="664" text-anchor="middle">TypeScript · Three.js</text>
-<rect x="798.0" y="630.0" width="140" height="44" rx="22.0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<circle cx="814.0" cy="652" r="3.5" fill="#6e7781"/>
-<text class="l" x="875.0" y="649" text-anchor="middle">Rust VPN</text>
-<text class="s" x="875.0" y="664" text-anchor="middle">dual encryption</text>
-<text class="et" x="668" y="100" text-anchor="start" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">context engine</text>
-<text class="et" x="480" y="188" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">calls app APIs</text>
-<text class="et" x="446" y="47" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">builds both nightly</text>
-<text class="et" x="866" y="258" text-anchor="start" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">inference</text>
-<text class="et" x="556" y="249" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">images</text>
-<text class="et" x="652" y="307" text-anchor="end" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">unloads the LLM first</text>
-<text class="et" x="239" y="450" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Pi-hole API</text>
-<text class="et" x="128" y="446" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">DNS log · device names</text>
-<text class="et" x="774" y="451" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">bot</text>
-<text class="et" x="560" y="462" text-anchor="middle" stroke="#f6f8fa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">uptime alerts</text>
-<text class="et" x="699" y="576" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">community</text>
-<text class="s" x="954" y="722" text-anchor="end">outlined = public repo (links below) · grey dot = private for now · lines = what talks to what</text>
+<defs>
+<marker id="a-flow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#0b5cad"/></marker>
+<marker id="a-ring" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#7a3fd1"/></marker>
+</defs>
+<rect x="12" y="12" width="936" height="184" rx="16" fill="#ffffff" stroke="#d1d9e0"/>
+<text class="h" x="30" y="37">COLMI SMART RINGS</text>
+<path d="M282,216 H932 a16,16 0 0 1 16,16 V728 a16,16 0 0 1 -16,16 H28 a16,16 0 0 1 -16,-16 V448 a16,16 0 0 1 16,-16 H250 a16,16 0 0 0 16,-16 V232 a16,16 0 0 1 16,-16 Z" fill="#ffffff" stroke="#d1d9e0"/>
+<text class="h" x="930" y="241" text-anchor="end">HOME SERVER</text>
+<rect x="496" y="316" width="430" height="104" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text class="h" x="512" y="339">TWO PASCAL GPUS</text>
+<text class="s" x="910" y="339" text-anchor="end">GTX 1080 + GTX 1070</text>
+<rect x="26" y="488" width="908" height="238" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text class="h" x="338" y="513">HOME HUB</text><text class="s" x="420" y="513">one Python server</text>
+<rect x="12" y="872" width="936" height="104" rx="16" fill="#ffffff" stroke="#d1d9e0"/>
+<text class="h" x="30" y="897">ALSO ON THE BENCH</text>
+<g data-from="firmware" data-to="rings" class="c"><path class="r" d="M232,120 L375,120" marker-end="url(#a-ring)"/><path class="g" d="M232,120 L375,120" style="animation-delay:-0.00s"/><path class="f" d="M232,120 L375,120" style="animation-delay:-0.00s"/></g>
+<g data-from="firmware" data-to="app" class="c"><path class="r" d="M134,97 L134,85.5 Q134,74 145.5,74 L730,74" marker-end="url(#a-ring)"/><path class="g" d="M134,97 L134,85.5 Q134,74 145.5,74 L730,74" style="animation-delay:-0.37s"/><path class="f" d="M134,97 L134,85.5 Q134,74 145.5,74 L730,74" style="animation-delay:-0.37s"/></g>
+<g data-from="rings" data-to="app" class="c"><path class="r" d="M582,104 L731.5,104" marker-end="url(#a-ring)"/><path class="g" d="M582,104 L731.5,104" style="animation-delay:-0.74s"/><path class="f" d="M582,104 L731.5,104" style="animation-delay:-0.74s"/></g>
+<g data-from="rings" data-to="tools" class="c"><path class="r" d="M582,136 L731.5,136" marker-end="url(#a-ring)"/><path class="g" d="M582,136 L731.5,136" style="animation-delay:-1.11s"/><path class="f" d="M582,136 L731.5,136" style="animation-delay:-1.11s"/></g>
+<g data-from="game" data-to="discord"><path class="r" d="M134,291 L134,358" marker-end="url(#a-flow)"/><path class="g" d="M134,291 L134,358" style="animation-delay:-0.18s"/><path class="f" d="M134,291 L134,358" style="animation-delay:-0.18s"/></g>
+<g data-from="discord" data-to="hermes"><path class="r" d="M209,377 L280,377" marker-end="url(#a-flow)"/><path class="g" d="M209,377 L280,377" style="animation-delay:-0.55s"/><path class="f" d="M209,377 L280,377" style="animation-delay:-0.55s"/></g>
+<g data-from="hermes" data-to="discord"><path class="r" d="M283,393 L212,393" marker-end="url(#a-flow)"/><path class="g" d="M283,393 L212,393" style="animation-delay:-0.92s"/><path class="f" d="M283,393 L212,393" style="animation-delay:-0.92s"/></g>
+<g data-from="vcc" data-to="hermes"><path class="r" d="M365,291 L365,358" marker-end="url(#a-flow)"/><path class="g" d="M365,291 L365,358" style="animation-delay:-1.29s"/><path class="f" d="M365,291 L365,358" style="animation-delay:-1.29s"/></g>
+<g data-from="llama" data-to="hermes"><path class="r" d="M513,384 L450,384" marker-end="url(#a-flow)"/><path class="g" d="M513,384 L450,384" style="animation-delay:-0.36s"/><path class="f" d="M513,384 L450,384" style="animation-delay:-0.36s"/></g>
+<g data-from="comfy" data-to="llama"><path class="r" d="M744,384 L680,384" marker-end="url(#a-flow)"/><path class="g" d="M744,384 L680,384" style="animation-delay:-0.73s"/><path class="f" d="M744,384 L680,384" style="animation-delay:-0.73s"/></g>
+<g data-from="control" data-to="discord"><path class="r" d="M134,539 L134,410" marker-end="url(#a-flow)"/><path class="g" d="M134,539 L134,410" style="animation-delay:-1.10s"/><path class="f" d="M134,539 L134,410" style="animation-delay:-1.10s"/></g>
+<g data-from="hermes" data-to="transmute"><path class="r" d="M306,407 L306,536" marker-end="url(#a-flow)"/><path class="g" d="M306,407 L306,536" style="animation-delay:-0.17s"/><path class="f" d="M306,407 L306,536" style="animation-delay:-0.17s"/></g>
+<g data-from="hermes" data-to="HUB"><path class="r" d="M374,407 L374,485" marker-end="url(#a-flow)"/><path class="g" d="M374,407 L374,485" style="animation-delay:-0.54s"/><path class="f" d="M374,407 L374,485" style="animation-delay:-0.54s"/></g>
+<g data-from="lookout" data-to="hermes"><path class="r" d="M552,539 L552,460 Q552,448 540,448 L436,448 Q424,448 424,436 L424,410" marker-end="url(#a-flow)"/><path class="g" d="M552,539 L552,460 Q552,448 540,448 L436,448 Q424,448 424,436 L424,410" style="animation-delay:-0.91s"/><path class="f" d="M552,539 L552,460 Q552,448 540,448 L436,448 Q424,448 424,436 L424,410" style="animation-delay:-0.91s"/></g>
+<g data-from="llama" data-to="lookout"><path class="r" d="M638,407 L638,536" marker-end="url(#a-flow)"/><path class="g" d="M638,407 L638,536" style="animation-delay:-1.28s"/><path class="f" d="M638,407 L638,536" style="animation-delay:-1.28s"/></g>
+<g data-from="comfy" data-to="gallery"><path class="r" d="M826,407 L826,536" marker-end="url(#a-flow)"/><path class="g" d="M826,407 L826,536" style="animation-delay:-0.35s"/><path class="f" d="M826,407 L826,536" style="animation-delay:-0.35s"/></g>
+<g data-from="pihole" data-to="loom"><path class="r" d="M152,799 L152,712" marker-end="url(#a-flow)"/><path class="g" d="M152,799 L152,712" style="animation-delay:-0.72s"/><path class="f" d="M152,799 L152,712" style="animation-delay:-0.72s"/></g>
+<g data-from="loom" data-to="pihole"><path class="r" d="M184,709 L184,796" marker-end="url(#a-flow)"/><path class="g" d="M184,709 L184,796" style="animation-delay:-1.09s"/><path class="f" d="M184,709 L184,796" style="animation-delay:-1.09s"/></g>
+<g data-from="pifleet" data-to="pihole"><path class="r" d="M334,709 L334,796" marker-end="url(#a-flow)"/><path class="g" d="M334,709 L334,796" style="animation-delay:-0.16s"/><path class="f" d="M334,709 L334,796" style="animation-delay:-0.16s"/></g>
+<g data-from="govee" data-to="smarthub"><path class="r" d="M579,799 L579,712" marker-end="url(#a-flow)"/><path class="g" d="M579,799 L579,712" style="animation-delay:-0.53s"/><path class="f" d="M579,799 L579,712" style="animation-delay:-0.53s"/></g>
+<g data-from="smarthub" data-to="govee"><path class="r" d="M611,709 L611,796" marker-end="url(#a-flow)"/><path class="g" d="M611,709 L611,796" style="animation-delay:-0.90s"/><path class="f" d="M611,709 L611,796" style="animation-delay:-0.90s"/></g>
+<g data-from="p1s" data-to="modeller"><path class="r" d="M810,799 L810,712" marker-end="url(#a-flow)"/><path class="g" d="M810,799 L810,712" style="animation-delay:-1.27s"/><path class="f" d="M810,799 L810,712" style="animation-delay:-1.27s"/></g>
+<g data-from="modeller" data-to="p1s"><path class="r" d="M842,709 L842,796" marker-end="url(#a-flow)"/><path class="g" d="M842,709 L842,796" style="animation-delay:-0.34s"/><path class="f" d="M842,709 L842,796" style="animation-delay:-0.34s"/></g>
+<g id="n-firmware"><rect x="36" y="97" width="196" height="46" rx="23" fill="#f5efff" stroke="#7a3fd1" stroke-width="1.6"/><text class="l" x="134" y="117" text-anchor="middle">colmi-ring-firmware</text><text class="s" x="134" y="134" text-anchor="middle">patched firmware</text></g>
+<g id="n-rings"><rect x="378" y="86" width="204" height="68" rx="20" fill="#f5efff" stroke="#7a3fd1" stroke-width="1.6"/><clipPath id="hole"><ellipse cx="428" cy="112" rx="27" ry="10.5"/></clipPath><linearGradient id="band"><stop offset="0" stop-color="#4b535d"/><stop offset=".3" stop-color="#9aa5b1"/><stop offset="1" stop-color="#4b535d"/></linearGradient><path d="M396,112 v16 a32,14 0 0 0 64,0 v-16 Z" fill="url(#band)"/><ellipse cx="428" cy="112" rx="32" ry="14" fill="#c9d1d9"/><ellipse cx="428" cy="112" rx="27" ry="10.5" fill="#30363d"/><ellipse cx="428" cy="128" rx="27" ry="10.5" fill="#f5efff" clip-path="url(#hole)"/><circle class="p" cx="424" cy="107" r="2.4"/><circle cx="424" cy="107" r="2.4" fill="#1a7f37"/><circle cx="433" cy="107" r="1.8" fill="#f85149"/><text class="l" x="524" y="108" text-anchor="middle">Colmi rings</text><text class="s" x="524" y="126" text-anchor="middle">R09 and R12</text><text class="s" x="524" y="142" text-anchor="middle">Bluetooth LE</text></g>
+<g id="n-app"><rect x="728" y="65" width="196" height="46" rx="23" fill="#f5efff" stroke="#7a3fd1" stroke-width="1.6"/><text class="l" x="826" y="85" text-anchor="middle">RingLab</text><text class="s" x="826" y="102" text-anchor="middle">Android app</text></g>
+<g id="n-tools"><rect x="728" y="129" width="196" height="46" rx="23" fill="#f5efff" stroke="#7a3fd1" stroke-width="1.6"/><text class="l" x="826" y="149" text-anchor="middle">colmi-ring-tools</text><text class="s" x="826" y="166" text-anchor="middle">sync to a PC</text></g>
+<g id="n-game"><rect x="59" y="245" width="150" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="134" y="265" text-anchor="middle">4v4 tactics game</text><text class="s" x="134" y="282" text-anchor="middle">TypeScript · Three.js</text></g>
+<g id="n-discord"><rect x="59" y="361" width="150" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="134" y="381" text-anchor="middle">Discord</text><text class="s" x="134" y="398" text-anchor="middle">chat · alerts · devlog</text></g>
+<g id="n-vcc"><rect x="283" y="245" width="164" height="46" rx="23" fill="#e8f3ff" stroke="#0b5cad" stroke-width="1.6"/><text class="l" x="365" y="265" text-anchor="middle">hermes-vcc-engine</text><text class="s" x="365" y="282" text-anchor="middle">context compaction</text></g>
+<g id="n-hermes"><rect x="283" y="361" width="164" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="365" y="381" text-anchor="middle">Hermes Agent</text><text class="s" x="365" y="398" text-anchor="middle">AI agent · cron jobs</text></g>
+<g id="n-llama"><rect x="513" y="361" width="164" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="381" text-anchor="middle">llama.cpp router</text><text class="s" x="595" y="398" text-anchor="middle">local Qwen4 35B</text></g>
+<g id="n-comfy"><rect x="744" y="361" width="164" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="381" text-anchor="middle">ComfyUI</text><text class="s" x="826" y="398" text-anchor="middle">image generation</text></g>
+<g id="n-control"><rect x="39" y="539" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="134" y="559" text-anchor="middle">Control Room</text><text class="s" x="134" y="576" text-anchor="middle">uptime · GPUs · spend</text></g>
+<g id="n-transmute"><rect x="270" y="539" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="365" y="559" text-anchor="middle">Transmute</text><text class="s" x="365" y="576" text-anchor="middle">offline file converter</text></g>
+<g id="n-lookout"><rect x="500" y="539" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="559" text-anchor="middle">Lookout</text><text class="s" x="595" y="576" text-anchor="middle">watches for opportunities</text></g>
+<g id="n-gallery"><rect x="731" y="539" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="559" text-anchor="middle">AI Gallery</text><text class="s" x="826" y="576" text-anchor="middle">rates image models</text></g>
+<g id="n-deck"><rect x="39" y="601" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="134" y="621" text-anchor="middle">The Deck</text><text class="s" x="134" y="638" text-anchor="middle">home page for every app</text></g>
+<g id="n-transcribe"><rect x="270" y="601" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="365" y="621" text-anchor="middle">Transcribe</text><text class="s" x="365" y="638" text-anchor="middle">Whisper speech to text</text></g>
+<g id="n-leadradar"><rect x="500" y="601" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="621" text-anchor="middle">Lead Radar</text><text class="s" x="595" y="638" text-anchor="middle">municipal lead tracker</text></g>
+<g id="n-benchbook"><rect x="731" y="601" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="621" text-anchor="middle">Benchbook</text><text class="s" x="826" y="638" text-anchor="middle">before/after benchmarks</text></g>
+<g id="n-loom"><rect x="39" y="663" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="134" y="683" text-anchor="middle">Loom</text><text class="s" x="134" y="700" text-anchor="middle">network defence</text></g>
+<g id="n-pifleet"><rect x="270" y="663" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="365" y="683" text-anchor="middle">Pi Fleet</text><text class="s" x="365" y="700" text-anchor="middle">Raspberry Pis</text></g>
+<g id="n-smarthub"><rect x="500" y="663" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="683" text-anchor="middle">Smart Hub</text><text class="s" x="595" y="700" text-anchor="middle">smart home devices</text></g>
+<g id="n-modeller"><rect x="731" y="663" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="683" text-anchor="middle">3D Modeller</text><text class="s" x="826" y="700" text-anchor="middle">viewer · slicer · printer</text></g>
+<g id="n-pihole"><rect x="99" y="799" width="300" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="249" y="819" text-anchor="middle">Pi-hole</text><text class="s" x="249" y="836" text-anchor="middle">DNS and DHCP on a Pi Zero 2 W</text></g>
+<g id="n-govee"><rect x="500" y="799" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="819" text-anchor="middle">Govee</text><text class="s" x="595" y="836" text-anchor="middle">lights · plugs · sensors</text></g>
+<g id="n-p1s"><rect x="731" y="799" width="190" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="819" text-anchor="middle">Bambu P1S</text><text class="s" x="826" y="836" text-anchor="middle">3D printer</text></g>
+<g id="n-airborne"><rect x="36" y="915" width="196" height="46" rx="23" fill="#e8f3ff" stroke="#0b5cad" stroke-width="1.6"/><text class="l" x="134" y="935" text-anchor="middle">airborne-oxide</text><text class="s" x="134" y="952" text-anchor="middle">Rust drone flight software</text></g>
+<g id="n-attendex"><rect x="267" y="915" width="196" height="46" rx="23" fill="#e8f3ff" stroke="#0b5cad" stroke-width="1.6"/><text class="l" x="365" y="935" text-anchor="middle">Attendex</text><text class="s" x="365" y="952" text-anchor="middle">attendance · live demo</text></g>
+<g id="n-oasis"><rect x="497" y="915" width="196" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="595" y="935" text-anchor="middle">OxidizedOasis</text><text class="s" x="595" y="952" text-anchor="middle">Rust data catalog</text></g>
+<g id="n-vpn"><rect x="728" y="915" width="196" height="46" rx="23" fill="#ffffff" stroke="#c3ccd5" stroke-width="1"/><text class="l" x="826" y="935" text-anchor="middle">Rust VPN</text><text class="s" x="826" y="952" text-anchor="middle">dual encryption</text></g>
+<text class="e" x="305" y="111" text-anchor="middle">patched image</text>
+<text class="e" x="431" y="66" text-anchor="middle">which readings the stock firmware makes up</text>
+<text class="e" x="655" y="97" text-anchor="middle">readings</text>
+<text class="e" x="655" y="129" text-anchor="middle">readings</text>
+<text class="e" x="143" y="330" text-anchor="start">devlog</text>
+<text class="e" x="237.5" y="368" text-anchor="middle">messages</text>
+<text class="e" x="237.5" y="410" text-anchor="middle">replies</text>
+<text class="e" x="374" y="330" text-anchor="start">compacted context</text>
+<text class="e" x="471.5" y="375" text-anchor="middle">answers</text>
+<text class="e" x="711" y="375" text-anchor="middle">unload</text>
+<text class="e" x="143" y="466" text-anchor="start">uptime alerts</text>
+<text class="e" x="298" y="466" text-anchor="end">nightly PRs</text>
+<text class="e" x="366" y="466" text-anchor="end">API calls</text>
+<text class="e" x="488" y="466" text-anchor="middle">finds to send</text>
+<text class="e" x="646" y="466" text-anchor="start">answers</text>
+<text class="e" x="834" y="466" text-anchor="start">images</text>
+<text class="e" x="144" y="762" text-anchor="end">DNS log</text>
+<text class="e" x="192" y="762" text-anchor="start">device names</text>
+<text class="e" x="342" y="762" text-anchor="start">commands</text>
+<text class="e" x="571" y="762" text-anchor="end">readings</text>
+<text class="e" x="619" y="762" text-anchor="start">commands</text>
+<text class="e" x="802" y="762" text-anchor="end">status · camera</text>
+<text class="e" x="850" y="762" text-anchor="start">print jobs</text>
+<text class="s" x="30" y="998">Dots move from sender to receiver. Labels say what is sent.</text><text class="s" x="930" y="998" text-anchor="end">Coloured outline = public repo, linked below</text>
 </svg>
